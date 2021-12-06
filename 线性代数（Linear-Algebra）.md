@@ -86,6 +86,9 @@ M^(-1) * M = I (单位矩阵）。
 * 但真正的叉乘是得到一个新的向量，这个向量垂直于v与w所在的平面（也就是围成的平行四边形），向量的长度等于平面四边形的面格。      
 * 垂直于平行四边形的向量有两个，方向相反；需要用右手法则确定向量的方向。   
 *     
+## 08第二部分 - 以线性变换的眼光看叉积
+* 导语：**From [Grothendieck], I have also learned not to take glory in the difficulty of a proof: difficulty means we have not understood. The idea is be able to paint a landscape in which the proof is obvious. --Pierre Deligna 从他[格罗滕迪克]和他的作品中，我还学到了一点：不以高难道的证明为傲，因为难度高意味着我们还没不理解。理想的情况是能够绘出一幅美景，而其中的证明显而易见。--皮埃尔 德利涅**
+* 
 
 
 
