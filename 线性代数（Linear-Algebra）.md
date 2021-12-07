@@ -88,9 +88,7 @@ M^(-1) * M = I (单位矩阵）。
 *     
 ## 08第二部分 - 以线性变换的眼光看叉积
 * 导语：**From [Grothendieck], I have also learned not to take glory in the difficulty of a proof: difficulty means we have not understood. The idea is be able to paint a landscape in which the proof is obvious. --Pierre Deligna 从他[格罗滕迪克]和他的作品中，我还学到了一点：不以高难道的证明为傲，因为难度高意味着我们还没不理解。理想的情况是能够绘出一幅美景，而其中的证明显而易见。--皮埃尔 德利涅**
-* 
-
-
-
-
-
+* 回顾：前面我们讲了两个向量的叉乘是得到一新的向量，新向量的方向是垂直于两个向量所在的平面，长度是两个向量（及平行边）围成的平行四边形的面积，并满足右手法则。
+* 假定v与w都是三维向量，Cross(v,w) = p还可以写成矩阵的形式。矩阵第一列是p=[i, j, k]向量，第二列是v=[v1, v2, v3]向量，第三列是w=[w1, w2, w3]向量。我们可以对这个矩阵求行列式的值det，D(M)= i*(v2w3 - v3w2) + j*(v3w1 - v1w3) + k*(v1w2 - v2w1)。你会发现，i, j, k的系数就是向量p。行列式的值就是向量p长度的平方，D(M) = |p| ^2。
+* 这样我们可以得到向量的一些性质：p 与 v 或 w 点乘的结果为0；v与w围成的平行四边形的面积为：|v||w|sinA，A为向量夹角。
+* 如何从几何角度理解向量的叉乘？已知Cross(v,w) = p，还是跟之前一样，我们构造一个矩阵M=[q, v, w], v、w为已知向量，q=[x,y,z]为未知向量。矩阵的行列式的值等于p与q的点乘。两个向量叉乘得到的向量再点乘，可以把任意一个向量从三维空间变换到一维空间。
